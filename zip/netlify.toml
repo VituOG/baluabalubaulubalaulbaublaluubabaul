@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "dist/app/browser"
+
+[context.production.environment]
+# Optional: specify Node version if required by Netlify (uncomment and set if needed)
+#  NODE_VERSION = "18"

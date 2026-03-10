@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Engenharia Front-end</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress (HUD) -->
+    <div class="scroll-progress-container"><div class="scroll-progress-bar" id="scroll-progress"></div></div>
+
+    <!-- Tela de Boot: Judgment Cut (Vergil DMC5) -->
+    <div id="boot-screen" class="boot-screen">
+        <div id="shatter-bg" class="shatter-bg">
+            <div class="shard shard-1"></div>
+            <div class="shard shard-2"></div>
+            <div class="shard shard-3"></div>
+            <div class="shard shard-4"></div>
+            <div class="shard shard-5"></div>
+            <div class="shard shard-6"></div>
+            <div class="shard shard-7"></div>
+            <div class="shard shard-8"></div>
+        </div>
+
+        <div class="slash slash-1"></div>
+        <div class="slash slash-2"></div>
+        <div class="slash slash-3"></div>
+        <div class="slash slash-4"></div>
+        <div class="slash slash-5"></div>
+        <div class="slash slash-6"></div>
+        <div class="slash slash-7"></div>
+        <div class="slash slash-8"></div>
+        <div class="slash slash-9"></div>
+        <div class="slash slash-10"></div>
+        <div class="slash slash-11"></div>
+        <div class="slash slash-12"></div>
+        <div class="slash slash-13"></div>
+        <div class="slash slash-14"></div>
+        <div class="slash slash-15"></div>
+        <div class="slash slash-16"></div>
+        <div class="slash slash-17"></div>
+        <div class="slash slash-18"></div>
+        <div class="slash slash-19"></div>
+        <div class="slash slash-20"></div>
+        <div class="slash slash-21"></div>
+        <div class="slash slash-22"></div>
+        <div class="slash slash-23"></div>
+        <div class="slash slash-24"></div>
+        
+        <div id="boot-flash" class="boot-flash"></div>
+    </div>
+
+    <!-- Textura de Ruído (Premium Feel) -->
+    <div class="noise-overlay"></div>
+    <div class="ambient-glow"></div>
+
+    <header class="cabecalho">
+        <div class="logo">Portfólio<span class="ponto-destaque">.</span></div>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#sobre">Expertise</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="menu-mobile-icone" aria-label="Abrir menu" role="button" tabindex="0">
+            <span></span><span></span><span></span>
+        </div>
+    </header>
+
+    <main id="conteudo-principal" class="escondido">
+        <section id="inicio" class="secao-apresentacao">
+            <div class="conteudo-apresentacao">
+                <div class="badge-premium">
+                    <span class="badge-dot"></span> Engenheiro Front-end Sênior
+                </div>
+                <h1>Arquitetando o futuro da web com <span class="texto-gradiente">precisão absoluta.</span></h1>
+                <p>Desenvolvo ecossistemas digitais de alta performance. Foco em arquitetura escalável, design system coeso e interações que elevam a experiência do usuário ao estado da arte.</p>
+                <div class="botoes-hero">
+                    <a href="#projetos" class="botao-primario">Explorar Projetos</a>
+                    <a href="https://github.com" target="_blank" class="botao-secundario" aria-label="Acessar GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="secao-projetos">
+            <div class="cabecalho-secao">
+                <h2 class="titulo-secao">Projetos em <span class="texto-gradiente">Destaque</span></h2>
+                <p class="subtitulo-secao">Uma seleção dos meus trabalhos mais complexos e refinados.</p>
+            </div>
+            
+            <div class="filtros-projetos">
+                <button class="filtro-btn ativo" data-filter="all">Todos</button>
+                <button class="filtro-btn" data-filter="react">React / Next.js</button>
+                <button class="filtro-btn" data-filter="uiux">UI & Design Systems</button>
+                <button class="filtro-btn" data-filter="performance">Performance</button>
+            </div>
+
+            <div class="arquivos-grid">
+                <!-- Projeto 1 -->
+                <article class="arquivo-card" data-tags="react">
+                    <div class="arquivo-glow"></div>
+                    <div class="arquivo-conteudo">
+                        <div class="arquivo-cabecalho">
+                            <span class="arquivo-id">SYS.PRJ-01</span>
+                            <span class="arquivo-status">Deploy: Ativo</span>
+                        </div>
+                        <h3 class="arquivo-titulo">Plataforma FinTech SaaS</h3>
+                        <p class="arquivo-desc">Dashboard institucional com processamento de dados em tempo real, gráficos interativos e arquitetura de micro-frontends. Foco absoluto em segurança e performance.</p>
+                        <div class="arquivo-techs">
+                            <span>TypeScript</span><span>React</span><span>Tailwind</span>
+                        </div>
+                        <div class="arquivo-links">
+                            <a href="https://github.com" target="_blank" class="arquivo-link">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Acessar Repositório
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto 2 -->
+                <article class="arquivo-card" data-tags="uiux">
+                    <div class="arquivo-glow"></div>
+                    <div class="arquivo-conteudo">
+                        <div class="arquivo-cabecalho">
+                            <span class="arquivo-id">SYS.PRJ-02</span>
+                            <span class="arquivo-status">Deploy: Ativo</span>
+                        </div>
+                        <h3 class="arquivo-titulo">Nexus Design System</h3>
+                        <p class="arquivo-desc">Biblioteca de componentes UI agnóstica de framework, focada em acessibilidade (WCAG 2.1 AA) e tokens de design escaláveis para múltiplas aplicações.</p>
+                        <div class="arquivo-techs">
+                            <span>Storybook</span><span>CSS Modules</span><span>A11y</span>
+                        </div>
+                        <div class="arquivo-links">
+                            <a href="https://github.com" target="_blank" class="arquivo-link">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Acessar Repositório
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projeto 3 -->
+                <article class="arquivo-card" data-tags="react performance">
+                    <div class="arquivo-glow"></div>
+                    <div class="arquivo-conteudo">
+                        <div class="arquivo-cabecalho">
+                            <span class="arquivo-id">SYS.PRJ-03</span>
+                            <span class="arquivo-status">Deploy: Ativo</span>
+                        </div>
+                        <h3 class="arquivo-titulo">E-commerce Headless</h3>
+                        <p class="arquivo-desc">Plataforma de vendas de altíssima performance (100/100 Lighthouse) utilizando SSG, ISR e animações fluidas para maximizar a taxa de conversão.</p>
+                        <div class="arquivo-techs">
+                            <span>Next.js</span><span>GraphQL</span><span>Framer Motion</span>
+                        </div>
+                        <div class="arquivo-links">
+                            <a href="https://github.com" target="_blank" class="arquivo-link">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Acessar Repositório
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao-sobre">
+            <div class="cabecalho-secao">
+                <h2 class="titulo-secao">Minha <span class="texto-gradiente">Expertise</span></h2>
+                <p class="subtitulo-secao">Clique nos módulos abaixo para acessar a documentação técnica das minhas habilidades.</p>
+            </div>
+            
+            <!-- Bento Grid de Habilidades -->
+            <div class="bento-grid">
+                <div class="bento-item span-2-col" data-habilidade="arquitetura">
+                    <div class="bento-bg"></div>
+                    <div class="bento-conteudo">
+                        <div class="bento-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cor-primaria)" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                            <span class="bento-mono">sys.arch</span>
+                        </div>
+                        <h3>Arquitetura Front-end</h3>
+                        <p>Desenho de soluções escaláveis, micro-frontends e state management complexo.</p>
+                    </div>
+                </div>
+
+                <div class="bento-item" data-habilidade="javascript">
+                    <div class="bento-bg"></div>
+                    <div class="bento-conteudo">
+                        <div class="bento-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cor-primaria)" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            <span class="bento-mono">core.js</span>
+                        </div>
+                        <h3>JavaScript Avançado</h3>
+                        <p>Proficiência em ES6+, Event Loop, Closures e manipulação de DOM de alta performance.</p>
+                    </div>
+                </div>
+
+                <div class="bento-item" data-habilidade="uiux">
+                    <div class="bento-bg"></div>
+                    <div class="bento-conteudo">
+                        <div class="bento-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cor-primaria)" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                            <span class="bento-mono">ui.render</span>
+                        </div>
+                        <h3>UI/UX & Animações</h3>
+                        <p>Implementação pixel-perfect, CSS moderno, WebGL e animações a 60fps.</p>
+                    </div>
+                </div>
+
+                <div class="bento-item span-2-col" data-habilidade="performance">
+                    <div class="bento-bg"></div>
+                    <div class="bento-conteudo">
+                        <div class="bento-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cor-primaria)" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            <span class="bento-mono">opt.perf</span>
+                        </div>
+                        <h3>Otimização & Web Vitals</h3>
+                        <p>Estratégias agressivas de cache, lazy loading, redução de bundle size e SEO técnico.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="secao-contato">
+            <div class="cabecalho-secao" style="margin: 0 auto 3rem auto; text-align: center;">
+                <h2 class="titulo-secao">Inicie uma <span class="texto-gradiente">Conexão</span></h2>
+                <p class="subtitulo-secao">Execute o protocolo de comunicação abaixo para entrar em contato.</p>
+            </div>
+
+            <div class="terminal-contato">
+                <div class="terminal-header">
+                    <div class="terminal-botoes">
+                        <span class="fechar"></span>
+                        <span class="minimizar"></span>
+                        <span class="maximizar"></span>
+                    </div>
+                    <div class="terminal-titulo">bash - root@portfolio:~</div>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="linha-comando" id="step-nome">
+                        <span class="prompt">root@portfolio:~$</span>
+                        <span class="comando">./init_contact.sh --name</span>
+                        <input type="text" id="input-nome" autocomplete="off" spellcheck="false" placeholder="Digite seu nome e pressione Enter...">
+                    </div>
+                    <div class="linha-comando escondida" id="step-email">
+                        <span class="prompt">root@portfolio:~$</span>
+                        <span class="comando">set_config --email</span>
+                        <input type="email" id="input-email" autocomplete="off" spellcheck="false" placeholder="Digite seu e-mail e pressione Enter...">
+                    </div>
+                    <div class="linha-comando escondida" id="step-mensagem">
+                        <span class="prompt">root@portfolio:~$</span>
+                        <span class="comando">echo "Mensagem:" > payload.txt</span>
+                        <input type="text" id="input-mensagem" autocomplete="off" spellcheck="false" placeholder="Digite sua mensagem e pressione Enter...">
+                    </div>
+                    <div class="linha-comando escondida" id="step-loading">
+                        <span class="prompt">root@portfolio:~$</span>
+                        <span class="comando text-destaque">Enviando pacotes criptografados... [████████████████] 100%</span>
+                    </div>
+                    <div class="linha-comando escondida" id="step-sucesso">
+                        <span class="prompt text-success">✔ Conexão estabelecida com sucesso. Retornarei o ping em breve.</span>
+                        <span class="cursor-pisca">_</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="links-contato" style="margin-top: 2rem;">
+                <a href="https://linkedin.com" target="_blank" class="arquivo-link" aria-label="Acessar LinkedIn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    LinkedIn
+                </a>
+                <a href="https://github.com" target="_blank" class="arquivo-link" aria-label="Acessar GitHub">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    GitHub
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <div class="logo-pequena">Portfólio<span class="ponto-destaque">.</span></div>
+            <p>&copy; 2026 - Engenharia Front-end. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Sistema Modal (Estilo Terminal/OS Moderno) -->
+    <div class="modal-overlay" id="modal-sistema">
+        <div class="modal-janela">
+            <div class="modal-cabecalho">
+                <div class="modal-controles">
+                    <span class="controle fechar" id="fechar-modal-btn"></span>
+                    <span class="controle minimizar"></span>
+                    <span class="controle maximizar"></span>
+                </div>
+                <span class="modal-caminho" id="modal-caminho">~/system/root</span>
+            </div>
+            <div class="modal-corpo">
+                <div class="artigo-habilidade">
+                    <h2 id="modal-titulo" class="texto-gradiente">Título</h2>
+                    <div id="modal-artigo" class="conteudo-artigo"></div>
+                    
+                    <div class="secao-links-modal">
+                        <h4 class="titulo-pequeno">Referências & Links</h4>
+                        <div class="links-artigo" id="modal-links"></div>
+                    </div>
+                </div>
+                <div class="secao-propostas">
+                    <h4 class="titulo-pequeno">Aplicações Práticas</h4>
+                    <ul class="lista-propostas" id="modal-propostas"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
